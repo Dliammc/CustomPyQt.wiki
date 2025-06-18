@@ -1,4 +1,3 @@
-# CButton
 <img src="https://github.com/Dliammc/CustomPyQt/blob/main/documentation_images/wiki_c_button_image.png" width=50% alt="CButton Image" class="center">
 
 ## Example
