@@ -15,7 +15,7 @@ combobox = CComboBox(app, values=["One", "Two", "Three"], current_value="CComboB
 | master                    | self, Any PySide Qt Widget or PyCt Widget                                        |
 | width                     | integer, width in pixels                                                         |
 | height                    | integer, height in pixels                                                        |
-| values                    | list: [string, string, ...], text and menu items                                 |
+| values                    | list: [string, string, ...], menu item's text values                             |
 | current_value             | string, default menu value or text value when there is no menu items             |
 | tooltip                   | string, tooltip                                                                  |
 | icon                      | string, image folder path                                                        |
