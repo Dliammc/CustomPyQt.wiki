@@ -20,7 +20,7 @@ button = CButton(app, text="CButton", command=button_click)
 | text                      | string, text                                                                    |
 | tooltip                   | string, tooltip                                                                 |
 | icon                      | string, image folder path                                                       |
-| icon_size                 | tuple: (integer, integer), image height in pixels                               |
+| icon_size                 | tuple: (image width, image height), image size in pixels                        |
 | font_family               | string, font                                                                    |
 | font_size                 | integer, font size in pixels                                                    |
 | font_style                | string, font style                                                              |
