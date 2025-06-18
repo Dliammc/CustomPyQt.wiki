@@ -1,1 +1,1 @@
-Welcome to the CustomPyQt wiki!
+[CutomPyQt Documentation and Tutorial](https://github.com/Dliammc/CustomPyQt/wiki/CustomPyQt-Documentation-and-Tutorial/_edit)
