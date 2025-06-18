@@ -17,7 +17,7 @@ pip install PyCt6
  * No Pages
 
 ### Widgets
- * [CButton](https://github.com/Dliammc/CustomPyQt/wiki/Home/_edit)
+ * [CButton](https://github.com/Dliammc/CustomPyQt/wiki/CButton)
 
 ### Windows
  * No Pages
