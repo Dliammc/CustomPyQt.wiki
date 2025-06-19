@@ -12,10 +12,10 @@ button = CButton(app, text="CButton", command=button_click)
 
 ## Arguments
 
-| Argument                  | Value                                             |
-| ------------------------- | ------------------------------------------------- |
-| master                    | self, Any PySide Qt Widget or PyCt Widget         |
-| width                     | integer, width in pixels                          |
+| Argument                  | Value                                                                           |
+| ------------------------- | ------------------------------------------------------------------------------- |
+| master                    | self, Any PySide Qt Widget or PyCt Widget                                       |
+| width                     | integer, width in pixels                                                        |
 | height                    | integer, height in pixels                                                       |
 | text                      | string, text                                                                    |
 | tooltip                   | string, tooltip                                                                 |
