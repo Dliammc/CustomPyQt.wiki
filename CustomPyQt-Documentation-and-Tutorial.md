@@ -18,6 +18,7 @@ pip install PyCt6
  * [CButton](https://github.com/Dliammc/CustomPyQt/wiki/CButton)
  * [CComboBox](https://github.com/Dliammc/CustomPyQt/wiki/CComboBox)
  * [CFrame](https://github.com/Dliammc/CustomPyQt/wiki/CFrame)
+ * [CLabel](https://github.com/Dliammc/CustomPyQt/wiki/CLabel)
 
 ### Windows
  * No Pages
