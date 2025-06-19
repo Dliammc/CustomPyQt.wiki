@@ -1,4 +1,4 @@
-<img src="https://github.com/Dliammc/CustomPyQt/blob/main/documentation_images/wiki_c_label_image.png" width=500>
+<img src="https://github.com/Dliammc/CustomPyQt/blob/main/documentation_images/wiki_c_label_image.png" alt="CLabel Image" width=500>
 
 ## Example
 
