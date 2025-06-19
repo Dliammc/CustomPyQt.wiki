@@ -21,10 +21,11 @@ pip install PyCt6
  * [CLabel](https://github.com/Dliammc/CustomPyQt/wiki/CLabel)
  * [CLineEdit](https://github.com/Dliammc/CustomPyQt/wiki/CLineEdit)
  * [CSlider](https://github.com/Dliammc/CustomPyQt/wiki/CSlider)
- * [CTextEdit](https://github.com/Dliammc/CustomPyQt/wiki/CTexEtdit)
+ * [CTextEdit](https://github.com/Dliammc/CustomPyQt/wiki/CTextEdit)
 
 ### Windows
- * No Pages
+ * [CMainWindow](https://github.com/Dliammc/CustomPyQt/wiki/CMainWindow)
+ * [CTopLevel](https://github.com/Dliammc/CustomPyQt/wiki/CTopLevel)
 
 
 
