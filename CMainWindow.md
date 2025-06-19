@@ -4,6 +4,7 @@
 
 ```python
 win = CMainWindow(width=400, height=250, title="CMainWindow")
+win.show()
 ```
 
 ## Arguments
