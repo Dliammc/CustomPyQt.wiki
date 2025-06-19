@@ -8,10 +8,7 @@ pip install PyCt6
 ### Tutorials
  * No Pages
 
-### Colors and Themes
- * No Pages
-
-### Appearance Mode
+### Methods
  * No Pages
 
 ### Widgets
