@@ -20,6 +20,7 @@ pip install PyCt6
  * [CFrame](https://github.com/Dliammc/CustomPyQt/wiki/CFrame)
  * [CLabel](https://github.com/Dliammc/CustomPyQt/wiki/CLabel)
  * [CLineEdit](https://github.com/Dliammc/CustomPyQt/wiki/CLineEdit)
+ * [CSlider](https://github.com/Dliammc/CustomPyQt/wiki/CSlider)
  * [CTextEdit](https://github.com/Dliammc/CustomPyQt/wiki/CTexEtdit)
 
 ### Windows
