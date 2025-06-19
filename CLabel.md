@@ -1,0 +1,31 @@
+<img src="https://github.com/Dliammc/CustomPyQt/blob/main/documentation_images/wiki_c_label_image.png" width=500>
+
+## Example
+
+```python
+
+label = CLabel(self, text="CLabel")
+
+```
+
+## Arguments
+
+| Argument                  | Value                                                                           |
+| ------------------------- | ------------------------------------------------------------------------------- |
+| master                    | self, Any PySide Qt Widget or PyCt Widget                                       |
+| width                     | integer, width in pixels                                                        |
+| height                    | integer, height in pixels                                                       |
+| text                      | string, text                                                                    |
+| tooltip                   | string, tooltip                                                                 |
+| icon                      | string, image folder path                                                       |
+| icon_size                 | tuple: (image width, image height), image size in pixels                        |
+| font_family               | string, font                                                                    |
+| font_size                 | integer, font size in pixels                                                    |
+| font_style                | string, font style                                                              |
+| border_width              | integer, border width in pixels                                                 |
+| corner_radius             | integer, corner radius in pixels                                                |
+| text_color                | tuple: ("light color", "dark color") or single color, text color                |
+| background_color          | tuple: ("light color", "dark color") or single color, background color          |
+| border_color              | tuple: ("light color", "dark color") or single color, border color              |
+| disabled_text_color       | tuple: ("light color", "dark color") or single color, disabled text color       |
+| disabled_background_color | tuple: ("light color", "dark color") or single color, disabled background color |
