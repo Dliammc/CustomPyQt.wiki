@@ -10,6 +10,9 @@ pip install PyCt6
 
 ### Methods
  * [set_color_theme](https://github.com/Dliammc/CustomPyQt/wiki/set_color_theme)
+ * [set_appearance_mode](https://github.com/Dliammc/CustomPyQt/wiki/set_appearance_mode)
+ * [get_color_theme](https://github.com/Dliammc/CustomPyQt/wiki/get_color_theme)
+ * [get_appearance_mode](https://github.com/Dliammc/CustomPyQt/wiki/get_appearance_mode)
 
 ### Widgets
  * [CButton](https://github.com/Dliammc/CustomPyQt/wiki/CButton)
