@@ -9,7 +9,7 @@ pip install PyCt6
  * No Pages
 
 ### Methods
- * No Pages
+ * [set_color_theme](https://github.com/Dliammc/CustomPyQt/wiki/set_color_theme)
 
 ### Widgets
  * [CButton](https://github.com/Dliammc/CustomPyQt/wiki/CButton)
