@@ -26,7 +26,7 @@ toplevel.show()
 ```python
 .setWindowBackground(background_color)
 
-.setWindowTheme(sytem_theme)
+.setWindowTheme(system_theme)
 
 .setWindowIcon(icon_path)
 ```      
