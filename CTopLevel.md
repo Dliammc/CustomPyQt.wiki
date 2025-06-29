@@ -11,7 +11,6 @@ toplevel.show()
 
 | Argument                    | Value
 | --------------------------- | -------------------------------------------------------------------------------------- |
-| master                      | optional Qt Widget or PyCt widget parent                                               |
 | width                       | integer, width in pixels                                                               |
 | height                      | integer, height in pixels                                                              |
 | x                           | integer, x position in pixels                                                          |
