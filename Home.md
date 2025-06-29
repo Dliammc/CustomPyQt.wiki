@@ -8,7 +8,7 @@ pip install PyCt6
 ```
 
 ### Tutorials
- * No Pages
+ * [CustomPyQt Basics](https://github.com/Dliammc/CustomPyQt/wiki/CustomPyQt-Basics)
 
 ### Methods
  * [set_color_theme](https://github.com/Dliammc/CustomPyQt/wiki/set_color_theme)
