@@ -18,6 +18,7 @@ pip install PyCt6
  * [get_appearance_mode](https://github.com/Dliammc/CustomPyQt/wiki/get_appearance_mode)
 
 ### Widgets
+ * [CApplication](https://github.com/Dliammc/CustomPyQt/wiki/CApplication)
  * [CButton](https://github.com/Dliammc/CustomPyQt/wiki/CButton)
  * [CComboBox](https://github.com/Dliammc/CustomPyQt/wiki/CComboBox)
  * [CFrame](https://github.com/Dliammc/CustomPyQt/wiki/CFrame)
