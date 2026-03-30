@@ -33,3 +33,4 @@ button = CButton(app, text="CButton", command=button_click)
 | pressed_color             | tuple: ("light color", "dark color") or single color, pressed color             |
 | disabled_text_color       | tuple: ("light color", "dark color") or single color, disabled text color       |
 | disabled_background_color | tuple: ("light color", "dark color") or single color, disabled background color |
+| command                   | callable: callback function                                                     |
