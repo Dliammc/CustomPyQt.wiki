@@ -18,8 +18,6 @@ combobox = CComboBox(app, values=["One", "Two", "Three"], current_value="CComboB
 | values                    | list: [string, string, ...], menu item's text values                             |
 | current_value             | string, default menu value or text value when there is no menu items             |
 | tooltip                   | string, tooltip                                                                  |
-| icon                      | string, image folder path                                                        |
-| icon_size                 | tuple: (image width, image height), image size in pixels                         |
 | font_family               | string, font                                                                     |
 | font_size                 | integer, font size in pixels                                                     |
 | font_style                | string, font style                                                               |
@@ -33,8 +31,10 @@ combobox = CComboBox(app, values=["One", "Two", "Three"], current_value="CComboB
 | hover_color               | tuple: ("light color", "dark color") or single color, hover color                |
 | menu_background_color     | tuple: ("light color", "dark color") or single color, menu background color      |
 | menu_border_color         | tuple: ("light color", "dark color") or single color, menu border color          |
+| item_text_color     | tuple: ("light color", "dark color") or single color, menu item text color |
 | item_background_color     | tuple: ("light color", "dark color") or single color, menu item background color |
 | item_border_color         | tuple: ("light color", "dark color") or single color, menu item border color     |
+| item_hover_color         | tuple: ("light color", "dark color") or single color, menu item hover color     |
 | hover_color               | tuple: ("light color", "dark color") or single color, menu item hover color      |
 | disabled_text_color       | tuple: ("light color", "dark color") or single color, disabled text color        |
 | disabled_background_color | tuple: ("light color", "dark color") or single color, disabled background color  |
