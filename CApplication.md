@@ -1,4 +1,4 @@
-Create an application instance without the needing to use QApplication
+Create an application instance without the need for QApplication
 
 ## Example
 ```python
