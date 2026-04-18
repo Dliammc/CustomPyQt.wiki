@@ -1,4 +1,5 @@
-<img src="https://github.com/Dliammc/CustomPyQt/blob/main/documentation_images/wiki_c_combo_box_image.png" width=50% alt="CComboBox Image" class="center">
+<img src="https://github.com/Dliammc/CustomPyQt/blob/main/documentation_images/wiki_c_combobox_image_light.png" width=45% hspace="10px" vspace="10px" alt="CButton Image" class="center">
+<img src="https://github.com/Dliammc/CustomPyQt/blob/main/documentation_images/wiki_c_combobox_image_dark.png" width=45% hspace="10px" vspace="10px" alt="CButton Image" class="center">
 
 ## Example
 
